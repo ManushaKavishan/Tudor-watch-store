@@ -1,0 +1,35 @@
+CREATE DATABASE IF NOT EXISTS tudor_db CHARACTER SET utf8mb4;
+USE tudor_db;
+
+CREATE TABLE IF NOT EXISTS users (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(100) NOT NULL,
+  email VARCHAR(150) NOT NULL UNIQUE,
+  password VARCHAR(255) NOT NULL,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE IF NOT EXISTS products (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(100) NOT NULL,
+  price INT NOT NULL,
+  image VARCHAR(100) NOT NULL,
+  is_new TINYINT(1) DEFAULT 0
+);
+
+CREATE TABLE IF NOT EXISTS newsletter (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  email VARCHAR(150) NOT NULL UNIQUE,
+  subscribed_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+INSERT INTO products (name, price, image, is_new) VALUES
+('LONGINES ROSE', 85000, 'longines.svg', 1),
+('JAZZMASTER', 155000, 'jazzmaster.svg', 1),
+('DREYFUSS GOLD', 185000, 'dreyfuss.svg', 1),
+('PORTUGUESE ROSE', 125000, 'portuguese.svg', 1),
+('SPIRIT ROSE', 195000, 'spirit.svg', 0),
+('KHAKI PILOT', 98000, 'khaki.svg', 0),
+('JUBILEE BLACK', 71000, 'jubilee.svg', 0),
+('FOSSIL MES', 90000, 'fossil.svg', 0),
+('DUCHEN', 87000, 'duchen.svg', 0);

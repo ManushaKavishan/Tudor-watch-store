@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 300" role="img" aria-label="Watch">
+<rect x="62" y="0" width="76" height="110" rx="14" fill="#3a2523"/><rect x="62" y="190" width="76" height="110" rx="14" fill="#3a2523"/>
+<g stroke="#00000055" stroke-width="2"><path d="M70 20h60M70 40h60M70 260h60M70 280h60" /></g>
+<circle cx="100" cy="150" r="62" fill="#c8c8c8"/><circle cx="100" cy="150" r="54" fill="#111"/>
+<circle cx="100" cy="150" r="50" fill="#7a7a7a"/>
+<g stroke="#c8c8c8" stroke-width="3"><line x1="100.0" y1="106.0" x2="100.0" y2="101.0"/><line x1="122.0" y1="111.9" x2="124.5" y2="107.6"/><line x1="138.1" y1="128.0" x2="142.4" y2="125.5"/><line x1="144.0" y1="150.0" x2="149.0" y2="150.0"/><line x1="138.1" y1="172.0" x2="142.4" y2="174.5"/><line x1="122.0" y1="188.1" x2="124.5" y2="192.4"/><line x1="100.0" y1="194.0" x2="100.0" y2="199.0"/><line x1="78.0" y1="188.1" x2="75.5" y2="192.4"/><line x1="61.9" y1="172.0" x2="57.6" y2="174.5"/><line x1="56.0" y1="150.0" x2="51.0" y2="150.0"/><line x1="61.9" y1="128.0" x2="57.6" y2="125.5"/><line x1="78.0" y1="111.9" x2="75.5" y2="107.6"/></g>
+<circle cx="100" cy="128" r="9" fill="none" stroke="#c8c8c8" stroke-width="1.5"/><circle cx="82" cy="158" r="9" fill="none" stroke="#c8c8c8" stroke-width="1.5"/><circle cx="118" cy="158" r="9" fill="none" stroke="#c8c8c8" stroke-width="1.5"/>
+<path d="M100 150L100 112M100 150L124 160" stroke="#c8c8c8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="100" cy="150" r="4" fill="#c8c8c8"/><rect x="160" y="144" width="10" height="12" rx="2" fill="#c8c8c8"/>
+</svg>
